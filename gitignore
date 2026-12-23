@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+.streamlit/secrets.toml
+faiss_index/
+*.faiss
+*.pkl
+sample_documents/*
+!sample_documents/README.md
